@@ -1,0 +1,24 @@
+{
+  "name": "omniyat-mushrqah-booking",
+  "version": "1.0.0",
+  "private": true,
+  "description": "منصة حجز تذاكر مسرح مدارس الذكر لمؤسسة أمنيات مشرقة",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "embedded-postgres": "19.0.0-beta.20",
+    "playwright": "1.63.0"
+  },
+  "scripts": {
+    "test": "node --test --test-reporter=spec test/api.test.mjs test/ssl.test.mjs test/ui.test.mjs",
+    "test:api": "node --test --test-reporter=spec test/api.test.mjs",
+    "test:ssl": "node --test --test-reporter=spec test/ssl.test.mjs",
+    "test:ui": "node --test --test-reporter=spec test/ui.test.mjs",
+    "test:setup": "playwright install chromium"
+  }
+}
